@@ -730,7 +730,8 @@ const Header = ({ activeSection, setActiveSection, onFeatureSelect }) => {
             gap: '0.75rem',
             boxShadow: 'var(--shadow-card)',
             maxHeight: 'calc(100vh - 90px)',
-            overflowY: 'auto'
+            overflowY: 'auto',
+            zIndex: 1100
           }}
         >
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: '0.75rem', borderBottom: '1px solid rgba(29,30,34,0.1)' }}>
