@@ -9,11 +9,11 @@ export const ALL_STATES_PERFORMANCE = [
     "performanceCategory": "High",
     "mpCount": 3,
     "totalAllocatedCr": 40.3,
-    "totalUtilizedCr": 39.3,
-    "utilizationPct": 97.7,
+    "totalUtilizedCr": 39.5,
+    "utilizationPct": 98.1,
     "worksRecommended": 151,
-    "worksCompleted": 128,
-    "completionPct": 84.8,
+    "worksCompleted": 130,
+    "completionPct": 86.1,
     "constituencies": [
       {
         "id": "nagaland",
@@ -35,12 +35,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 2,
     "performanceCategory": "High",
     "mpCount": 91,
-    "totalAllocatedCr": 991.4,
-    "totalUtilizedCr": 1027.4,
+    "totalAllocatedCr": 995.0,
+    "totalUtilizedCr": 1030.9,
     "utilizationPct": 95.2,
-    "worksRecommended": 13785,
-    "worksCompleted": 9669,
-    "completionPct": 70.1,
+    "worksRecommended": 13829,
+    "worksCompleted": 9785,
+    "completionPct": 70.8,
     "constituencies": [
       {
         "id": "araria",
@@ -258,8 +258,8 @@ export const ALL_STATES_PERFORMANCE = [
     "performanceCategory": "High",
     "mpCount": 3,
     "totalAllocatedCr": 39.4,
-    "totalUtilizedCr": 35.7,
-    "utilizationPct": 90.4,
+    "totalUtilizedCr": 36.0,
+    "utilizationPct": 91.2,
     "worksRecommended": 307,
     "worksCompleted": 173,
     "completionPct": 56.4,
@@ -277,51 +277,19 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
-    "slug": "arunachal-pradesh",
-    "state": "Arunachal Pradesh",
-    "stateHi": "\u0905\u0930\u0941\u0923\u093e\u091a\u0932 \u092a\u094d\u0930\u0926\u0947\u0936",
-    "type": "State",
-    "rank": 4,
-    "performanceCategory": "High",
-    "mpCount": 4,
-    "totalAllocatedCr": 46.5,
-    "totalUtilizedCr": 40.9,
-    "utilizationPct": 88.0,
-    "worksRecommended": 707,
-    "worksCompleted": 564,
-    "completionPct": 79.8,
-    "constituencies": [
-      {
-        "id": "arunachal-east",
-        "name": "ARUNACHAL EAST",
-        "nameHi": "ARUNACHAL EAST"
-      },
-      {
-        "id": "arunachal-west",
-        "name": "ARUNACHAL WEST",
-        "nameHi": "ARUNACHAL WEST"
-      },
-      {
-        "id": "arunachal-pradesh-rajya-sabha-nodal-district",
-        "name": "Arunachal Pradesh (Rajya Sabha Nodal District)",
-        "nameHi": "Arunachal Pradesh (Rajya Sabha Nodal District)"
-      }
-    ]
-  },
-  {
     "slug": "manipur",
     "state": "Manipur",
     "stateHi": "\u092e\u0923\u093f\u092a\u0941\u0930",
     "type": "State",
-    "rank": 5,
+    "rank": 4,
     "performanceCategory": "High",
     "mpCount": 5,
-    "totalAllocatedCr": 45.9,
-    "totalUtilizedCr": 38.7,
-    "utilizationPct": 84.3,
-    "worksRecommended": 238,
+    "totalAllocatedCr": 46.2,
+    "totalUtilizedCr": 40.1,
+    "utilizationPct": 86.8,
+    "worksRecommended": 242,
     "worksCompleted": 137,
-    "completionPct": 57.6,
+    "completionPct": 56.6,
     "constituencies": [
       {
         "id": "inner-manipur",
@@ -341,16 +309,75 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
+    "slug": "arunachal-pradesh",
+    "state": "Arunachal Pradesh",
+    "stateHi": "\u0905\u0930\u0941\u0923\u093e\u091a\u0932 \u092a\u094d\u0930\u0926\u0947\u0936",
+    "type": "State",
+    "rank": 5,
+    "performanceCategory": "High",
+    "mpCount": 4,
+    "totalAllocatedCr": 48.1,
+    "totalUtilizedCr": 41.7,
+    "utilizationPct": 86.6,
+    "worksRecommended": 725,
+    "worksCompleted": 568,
+    "completionPct": 78.3,
+    "constituencies": [
+      {
+        "id": "arunachal-east",
+        "name": "ARUNACHAL EAST",
+        "nameHi": "ARUNACHAL EAST"
+      },
+      {
+        "id": "arunachal-west",
+        "name": "ARUNACHAL WEST",
+        "nameHi": "ARUNACHAL WEST"
+      },
+      {
+        "id": "arunachal-pradesh-rajya-sabha-nodal-district",
+        "name": "Arunachal Pradesh (Rajya Sabha Nodal District)",
+        "nameHi": "Arunachal Pradesh (Rajya Sabha Nodal District)"
+      }
+    ]
+  },
+  {
+    "slug": "mizoram",
+    "state": "Mizoram",
+    "stateHi": "\u092e\u093f\u091c\u094b\u0930\u092e",
+    "type": "State",
+    "rank": 6,
+    "performanceCategory": "High",
+    "mpCount": 3,
+    "totalAllocatedCr": 23.4,
+    "totalUtilizedCr": 18.9,
+    "utilizationPct": 80.7,
+    "worksRecommended": 386,
+    "worksCompleted": 202,
+    "completionPct": 52.3,
+    "constituencies": [
+      {
+        "id": "mizoram-st",
+        "name": "MIZORAM (ST)",
+        "nameHi": "MIZORAM (ST)"
+      },
+      {
+        "id": "mizoram-rajya-sabha-nodal-district",
+        "name": "Mizoram (Rajya Sabha Nodal District)",
+        "nameHi": "Mizoram (Rajya Sabha Nodal District)"
+      }
+    ]
+  },
+  {
     "slug": "meghalaya",
     "state": "Meghalaya",
     "stateHi": "\u092e\u0947\u0918\u093e\u0932\u092f",
     "type": "State",
-    "rank": 6,
-    "performanceCategory": "Average",
+    "rank": 7,
+    "performanceCategory": "High",
     "mpCount": 5,
     "totalAllocatedCr": 42.0,
-    "totalUtilizedCr": 33.3,
-    "utilizationPct": 79.3,
+    "totalUtilizedCr": 33.7,
+    "utilizationPct": 80.2,
     "worksRecommended": 1164,
     "worksCompleted": 731,
     "completionPct": 62.8,
@@ -377,12 +404,12 @@ export const ALL_STATES_PERFORMANCE = [
     "state": "Lakshadweep",
     "stateHi": "\u0932\u0915\u094d\u0937\u0926\u094d\u0935\u0940\u092a",
     "type": "Union Territory",
-    "rank": 7,
+    "rank": 8,
     "performanceCategory": "Average",
     "mpCount": 2,
     "totalAllocatedCr": 29.7,
-    "totalUtilizedCr": 23.5,
-    "utilizationPct": 79.2,
+    "totalUtilizedCr": 23.6,
+    "utilizationPct": 79.3,
     "worksRecommended": 77,
     "worksCompleted": 42,
     "completionPct": 54.5,
@@ -400,33 +427,6 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
-    "slug": "mizoram",
-    "state": "Mizoram",
-    "stateHi": "\u092e\u093f\u091c\u094b\u0930\u092e",
-    "type": "State",
-    "rank": 8,
-    "performanceCategory": "Average",
-    "mpCount": 3,
-    "totalAllocatedCr": 23.3,
-    "totalUtilizedCr": 18.3,
-    "utilizationPct": 78.5,
-    "worksRecommended": 385,
-    "worksCompleted": 202,
-    "completionPct": 52.5,
-    "constituencies": [
-      {
-        "id": "mizoram-st",
-        "name": "MIZORAM (ST)",
-        "nameHi": "MIZORAM (ST)"
-      },
-      {
-        "id": "mizoram-rajya-sabha-nodal-district",
-        "name": "Mizoram (Rajya Sabha Nodal District)",
-        "nameHi": "Mizoram (Rajya Sabha Nodal District)"
-      }
-    ]
-  },
-  {
     "slug": "uttar-pradesh",
     "state": "Uttar Pradesh",
     "stateHi": "\u0909\u0924\u094d\u0924\u0930 \u092a\u094d\u0930\u0926\u0947\u0936",
@@ -434,12 +434,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 9,
     "performanceCategory": "Average",
     "mpCount": 192,
-    "totalAllocatedCr": 2124.0,
-    "totalUtilizedCr": 1558.3,
-    "utilizationPct": 73.4,
-    "worksRecommended": 43296,
-    "worksCompleted": 23213,
-    "completionPct": 53.6,
+    "totalAllocatedCr": 2147.7,
+    "totalUtilizedCr": 1574.4,
+    "utilizationPct": 73.3,
+    "worksRecommended": 43728,
+    "worksCompleted": 23396,
+    "completionPct": 53.5,
     "constituencies": [
       {
         "id": "agra-sc",
@@ -856,12 +856,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 10,
     "performanceCategory": "Average",
     "mpCount": 27,
-    "totalAllocatedCr": 243.6,
-    "totalUtilizedCr": 178.0,
-    "utilizationPct": 73.1,
-    "worksRecommended": 4618,
-    "worksCompleted": 2472,
-    "completionPct": 53.5,
+    "totalAllocatedCr": 246.3,
+    "totalUtilizedCr": 180.5,
+    "utilizationPct": 73.3,
+    "worksRecommended": 4683,
+    "worksCompleted": 2508,
+    "completionPct": 53.6,
     "constituencies": [
       {
         "id": "bastar-st",
@@ -933,12 +933,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 11,
     "performanceCategory": "Average",
     "mpCount": 95,
-    "totalAllocatedCr": 1036.8,
-    "totalUtilizedCr": 750.4,
-    "utilizationPct": 72.4,
-    "worksRecommended": 12238,
-    "worksCompleted": 7944,
-    "completionPct": 64.9,
+    "totalAllocatedCr": 1049.8,
+    "totalUtilizedCr": 756.9,
+    "utilizationPct": 72.1,
+    "worksRecommended": 12570,
+    "worksCompleted": 8090,
+    "completionPct": 64.4,
     "constituencies": [
       {
         "id": "arakkonam",
@@ -1177,12 +1177,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 13,
     "performanceCategory": "Needs Improvement",
     "mpCount": 67,
-    "totalAllocatedCr": 666.0,
-    "totalUtilizedCr": 460.7,
-    "utilizationPct": 69.2,
-    "worksRecommended": 17655,
-    "worksCompleted": 7506,
-    "completionPct": 42.5,
+    "totalAllocatedCr": 671.4,
+    "totalUtilizedCr": 466.4,
+    "utilizationPct": 69.5,
+    "worksRecommended": 17758,
+    "worksCompleted": 7514,
+    "completionPct": 42.3,
     "constituencies": [
       {
         "id": "balaghat",
@@ -1344,12 +1344,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 14,
     "performanceCategory": "Needs Improvement",
     "mpCount": 11,
-    "totalAllocatedCr": 111.6,
-    "totalUtilizedCr": 76.4,
-    "utilizationPct": 68.5,
-    "worksRecommended": 4680,
-    "worksCompleted": 1630,
-    "completionPct": 34.8,
+    "totalAllocatedCr": 113.5,
+    "totalUtilizedCr": 77.4,
+    "utilizationPct": 68.2,
+    "worksRecommended": 4734,
+    "worksCompleted": 1660,
+    "completionPct": 35.1,
     "constituencies": [
       {
         "id": "hamirpur-hp",
@@ -1386,11 +1386,11 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 15,
     "performanceCategory": "Needs Improvement",
     "mpCount": 32,
-    "totalAllocatedCr": 339.9,
-    "totalUtilizedCr": 228.1,
-    "utilizationPct": 67.1,
-    "worksRecommended": 9044,
-    "worksCompleted": 2616,
+    "totalAllocatedCr": 341.5,
+    "totalUtilizedCr": 228.3,
+    "utilizationPct": 66.9,
+    "worksRecommended": 9068,
+    "worksCompleted": 2625,
     "completionPct": 28.9,
     "constituencies": [
       {
@@ -1478,12 +1478,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 16,
     "performanceCategory": "Needs Improvement",
     "mpCount": 57,
-    "totalAllocatedCr": 522.4,
-    "totalUtilizedCr": 343.0,
+    "totalAllocatedCr": 524.0,
+    "totalUtilizedCr": 344.3,
     "utilizationPct": 65.7,
-    "worksRecommended": 8710,
-    "worksCompleted": 4530,
-    "completionPct": 52.0,
+    "worksRecommended": 8726,
+    "worksCompleted": 4545,
+    "completionPct": 52.1,
     "constituencies": [
       {
         "id": "ajmer",
@@ -1625,12 +1625,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 17,
     "performanceCategory": "Needs Improvement",
     "mpCount": 5,
-    "totalAllocatedCr": 53.4,
-    "totalUtilizedCr": 34.4,
-    "utilizationPct": 64.3,
-    "worksRecommended": 366,
+    "totalAllocatedCr": 53.9,
+    "totalUtilizedCr": 34.5,
+    "utilizationPct": 63.9,
+    "worksRecommended": 367,
     "worksCompleted": 227,
-    "completionPct": 62.0,
+    "completionPct": 61.9,
     "constituencies": [
       {
         "id": "tripura-east-st",
@@ -1656,13 +1656,13 @@ export const ALL_STATES_PERFORMANCE = [
     "type": "State",
     "rank": 18,
     "performanceCategory": "Needs Improvement",
-    "mpCount": 95,
-    "totalAllocatedCr": 907.4,
-    "totalUtilizedCr": 574.7,
-    "utilizationPct": 63.3,
-    "worksRecommended": 12439,
-    "worksCompleted": 7422,
-    "completionPct": 59.7,
+    "mpCount": 96,
+    "totalAllocatedCr": 930.1,
+    "totalUtilizedCr": 577.9,
+    "utilizationPct": 62.1,
+    "worksRecommended": 12721,
+    "worksCompleted": 7485,
+    "completionPct": 58.8,
     "constituencies": [
       {
         "id": "alipurduars-st",
@@ -1889,12 +1889,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 19,
     "performanceCategory": "Needs Improvement",
     "mpCount": 35,
-    "totalAllocatedCr": 318.9,
-    "totalUtilizedCr": 200.2,
-    "utilizationPct": 62.8,
-    "worksRecommended": 4781,
-    "worksCompleted": 1020,
-    "completionPct": 21.3,
+    "totalAllocatedCr": 326.3,
+    "totalUtilizedCr": 201.0,
+    "utilizationPct": 61.6,
+    "worksRecommended": 4876,
+    "worksCompleted": 1026,
+    "completionPct": 21.0,
     "constituencies": [
       {
         "id": "assam-rajya-sabha-nodal-district",
@@ -1974,66 +1974,19 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
-    "slug": "uttarakhand",
-    "state": "Uttarakhand",
-    "stateHi": "\u0909\u0924\u094d\u0924\u0930\u093e\u0916\u0902\u0921",
-    "type": "State",
-    "rank": 20,
-    "performanceCategory": "Needs Improvement",
-    "mpCount": 13,
-    "totalAllocatedCr": 141.0,
-    "totalUtilizedCr": 86.8,
-    "utilizationPct": 61.6,
-    "worksRecommended": 4268,
-    "worksCompleted": 2296,
-    "completionPct": 53.8,
-    "constituencies": [
-      {
-        "id": "almora-sc",
-        "name": "ALMORA(SC)",
-        "nameHi": "ALMORA(SC)"
-      },
-      {
-        "id": "garhwal",
-        "name": "GARHWAL",
-        "nameHi": "GARHWAL"
-      },
-      {
-        "id": "hardwar",
-        "name": "HARDWAR",
-        "nameHi": "HARDWAR"
-      },
-      {
-        "id": "nainital-udham-singh-nag",
-        "name": "NAINITAL UDHAM SINGH NAG.",
-        "nameHi": "NAINITAL UDHAM SINGH NAG."
-      },
-      {
-        "id": "tehri-garhwal",
-        "name": "TEHRI GARHWAL",
-        "nameHi": "TEHRI GARHWAL"
-      },
-      {
-        "id": "uttarakhand-rajya-sabha-nodal-district",
-        "name": "Uttarakhand (Rajya Sabha Nodal District)",
-        "nameHi": "Uttarakhand (Rajya Sabha Nodal District)"
-      }
-    ]
-  },
-  {
     "slug": "punjab",
     "state": "Punjab",
     "stateHi": "\u092a\u0902\u091c\u093e\u092c",
     "type": "State",
-    "rank": 21,
+    "rank": 20,
     "performanceCategory": "Needs Improvement",
-    "mpCount": 18,
-    "totalAllocatedCr": 254.1,
-    "totalUtilizedCr": 155.3,
-    "utilizationPct": 61.1,
-    "worksRecommended": 6336,
-    "worksCompleted": 2196,
-    "completionPct": 34.7,
+    "mpCount": 19,
+    "totalAllocatedCr": 263.6,
+    "totalUtilizedCr": 159.7,
+    "utilizationPct": 60.6,
+    "worksRecommended": 6635,
+    "worksCompleted": 2232,
+    "completionPct": 33.6,
     "constituencies": [
       {
         "id": "amritsar",
@@ -2108,6 +2061,53 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
+    "slug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateHi": "\u0909\u0924\u094d\u0924\u0930\u093e\u0916\u0902\u0921",
+    "type": "State",
+    "rank": 21,
+    "performanceCategory": "Needs Improvement",
+    "mpCount": 13,
+    "totalAllocatedCr": 144.9,
+    "totalUtilizedCr": 87.2,
+    "utilizationPct": 60.2,
+    "worksRecommended": 4350,
+    "worksCompleted": 2298,
+    "completionPct": 52.8,
+    "constituencies": [
+      {
+        "id": "almora-sc",
+        "name": "ALMORA(SC)",
+        "nameHi": "ALMORA(SC)"
+      },
+      {
+        "id": "garhwal",
+        "name": "GARHWAL",
+        "nameHi": "GARHWAL"
+      },
+      {
+        "id": "hardwar",
+        "name": "HARDWAR",
+        "nameHi": "HARDWAR"
+      },
+      {
+        "id": "nainital-udham-singh-nag",
+        "name": "NAINITAL UDHAM SINGH NAG.",
+        "nameHi": "NAINITAL UDHAM SINGH NAG."
+      },
+      {
+        "id": "tehri-garhwal",
+        "name": "TEHRI GARHWAL",
+        "nameHi": "TEHRI GARHWAL"
+      },
+      {
+        "id": "uttarakhand-rajya-sabha-nodal-district",
+        "name": "Uttarakhand (Rajya Sabha Nodal District)",
+        "nameHi": "Uttarakhand (Rajya Sabha Nodal District)"
+      }
+    ]
+  },
+  {
     "slug": "chandigarh",
     "state": "Chandigarh",
     "stateHi": "\u091a\u0902\u0921\u0940\u0917\u0922\u093c",
@@ -2115,12 +2115,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 22,
     "performanceCategory": "Needs Improvement",
     "mpCount": 3,
-    "totalAllocatedCr": 16.1,
-    "totalUtilizedCr": 9.7,
-    "utilizationPct": 59.9,
-    "worksRecommended": 177,
-    "worksCompleted": 78,
-    "completionPct": 44.1,
+    "totalAllocatedCr": 16.6,
+    "totalUtilizedCr": 9.9,
+    "utilizationPct": 59.8,
+    "worksRecommended": 182,
+    "worksCompleted": 79,
+    "completionPct": 43.4,
     "constituencies": [
       {
         "id": "chandigarh",
@@ -2135,19 +2135,166 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
+    "slug": "andhra-pradesh",
+    "state": "Andhra Pradesh",
+    "stateHi": "\u0906\u0902\u0927\u094d\u0930 \u092a\u094d\u0930\u0926\u0947\u0936",
+    "type": "State",
+    "rank": 23,
+    "performanceCategory": "Needs Improvement",
+    "mpCount": 62,
+    "totalAllocatedCr": 604.9,
+    "totalUtilizedCr": 350.0,
+    "utilizationPct": 57.9,
+    "worksRecommended": 8774,
+    "worksCompleted": 4664,
+    "completionPct": 53.2,
+    "constituencies": [
+      {
+        "id": "amalapuram-sc",
+        "name": "AMALAPURAM(SC)",
+        "nameHi": "AMALAPURAM(SC)"
+      },
+      {
+        "id": "anakapalle",
+        "name": "ANAKAPALLE",
+        "nameHi": "ANAKAPALLE"
+      },
+      {
+        "id": "anantapur",
+        "name": "ANANTAPUR",
+        "nameHi": "ANANTAPUR"
+      },
+      {
+        "id": "araku-st",
+        "name": "ARAKU(ST)",
+        "nameHi": "ARAKU(ST)"
+      },
+      {
+        "id": "andhra-pradesh-rajya-sabha-nodal-district",
+        "name": "Andhra Pradesh (Rajya Sabha Nodal District)",
+        "nameHi": "Andhra Pradesh (Rajya Sabha Nodal District)"
+      },
+      {
+        "id": "bapatla",
+        "name": "BAPATLA",
+        "nameHi": "BAPATLA"
+      },
+      {
+        "id": "chittoor",
+        "name": "CHITTOOR",
+        "nameHi": "CHITTOOR"
+      },
+      {
+        "id": "eluru",
+        "name": "ELURU",
+        "nameHi": "ELURU"
+      },
+      {
+        "id": "guntur",
+        "name": "GUNTUR",
+        "nameHi": "GUNTUR"
+      },
+      {
+        "id": "hindupur",
+        "name": "HINDUPUR",
+        "nameHi": "HINDUPUR"
+      },
+      {
+        "id": "kadapa",
+        "name": "KADAPA",
+        "nameHi": "KADAPA"
+      },
+      {
+        "id": "kakinada",
+        "name": "KAKINADA",
+        "nameHi": "KAKINADA"
+      },
+      {
+        "id": "kurnool",
+        "name": "KURNOOL",
+        "nameHi": "KURNOOL"
+      },
+      {
+        "id": "machilipatnam",
+        "name": "MACHILIPATNAM",
+        "nameHi": "MACHILIPATNAM"
+      },
+      {
+        "id": "nandyal",
+        "name": "NANDYAL",
+        "nameHi": "NANDYAL"
+      },
+      {
+        "id": "narasapuram",
+        "name": "NARASAPURAM",
+        "nameHi": "NARASAPURAM"
+      },
+      {
+        "id": "narasaraopet",
+        "name": "NARASARAOPET",
+        "nameHi": "NARASARAOPET"
+      },
+      {
+        "id": "nellore-sc",
+        "name": "NELLORE(SC)",
+        "nameHi": "NELLORE(SC)"
+      },
+      {
+        "id": "ongole",
+        "name": "ONGOLE",
+        "nameHi": "ONGOLE"
+      },
+      {
+        "id": "rajahmundry",
+        "name": "RAJAHMUNDRY",
+        "nameHi": "RAJAHMUNDRY"
+      },
+      {
+        "id": "rajampet",
+        "name": "RAJAMPET",
+        "nameHi": "RAJAMPET"
+      },
+      {
+        "id": "srikakulam",
+        "name": "SRIKAKULAM",
+        "nameHi": "SRIKAKULAM"
+      },
+      {
+        "id": "tirupati-sc",
+        "name": "TIRUPATI(SC)",
+        "nameHi": "TIRUPATI(SC)"
+      },
+      {
+        "id": "vijayawada",
+        "name": "VIJAYAWADA",
+        "nameHi": "VIJAYAWADA"
+      },
+      {
+        "id": "visakhapatnam",
+        "name": "VISAKHAPATNAM",
+        "nameHi": "VISAKHAPATNAM"
+      },
+      {
+        "id": "vizianagaram",
+        "name": "VIZIANAGARAM",
+        "nameHi": "VIZIANAGARAM"
+      }
+    ]
+  },
+  {
     "slug": "karnataka",
     "state": "Karnataka",
     "stateHi": "\u0915\u0930\u094d\u0928\u093e\u091f\u0915",
     "type": "State",
-    "rank": 23,
+    "rank": 24,
     "performanceCategory": "Needs Improvement",
     "mpCount": 68,
-    "totalAllocatedCr": 703.4,
-    "totalUtilizedCr": 408.0,
-    "utilizationPct": 58.0,
-    "worksRecommended": 11692,
-    "worksCompleted": 4342,
-    "completionPct": 37.1,
+    "totalAllocatedCr": 720.2,
+    "totalUtilizedCr": 412.7,
+    "utilizationPct": 57.3,
+    "worksRecommended": 11877,
+    "worksCompleted": 4365,
+    "completionPct": 36.8,
     "constituencies": [
       {
         "id": "bagalkot",
@@ -2297,149 +2444,154 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
-    "slug": "andhra-pradesh",
-    "state": "Andhra Pradesh",
-    "stateHi": "\u0906\u0902\u0927\u094d\u0930 \u092a\u094d\u0930\u0926\u0947\u0936",
+    "slug": "gujarat",
+    "state": "Gujarat",
+    "stateHi": "\u0917\u0941\u091c\u0930\u093e\u0924",
     "type": "State",
-    "rank": 24,
+    "rank": 25,
     "performanceCategory": "Needs Improvement",
-    "mpCount": 62,
-    "totalAllocatedCr": 604.1,
-    "totalUtilizedCr": 345.3,
-    "utilizationPct": 57.2,
-    "worksRecommended": 8770,
-    "worksCompleted": 4643,
-    "completionPct": 52.9,
+    "mpCount": 59,
+    "totalAllocatedCr": 620.9,
+    "totalUtilizedCr": 350.0,
+    "utilizationPct": 56.4,
+    "worksRecommended": 17728,
+    "worksCompleted": 9234,
+    "completionPct": 52.1,
     "constituencies": [
       {
-        "id": "amalapuram-sc",
-        "name": "AMALAPURAM(SC)",
-        "nameHi": "AMALAPURAM(SC)"
+        "id": "ahmedabad-east",
+        "name": "AHMEDABAD EAST",
+        "nameHi": "AHMEDABAD EAST"
       },
       {
-        "id": "anakapalle",
-        "name": "ANAKAPALLE",
-        "nameHi": "ANAKAPALLE"
+        "id": "ahmedabad-west-sc",
+        "name": "AHMEDABAD WEST(SC)",
+        "nameHi": "AHMEDABAD WEST(SC)"
       },
       {
-        "id": "anantapur",
-        "name": "ANANTAPUR",
-        "nameHi": "ANANTAPUR"
+        "id": "amreli",
+        "name": "AMRELI",
+        "nameHi": "AMRELI"
       },
       {
-        "id": "araku-st",
-        "name": "ARAKU(ST)",
-        "nameHi": "ARAKU(ST)"
+        "id": "anand",
+        "name": "ANAND",
+        "nameHi": "ANAND"
       },
       {
-        "id": "andhra-pradesh-rajya-sabha-nodal-district",
-        "name": "Andhra Pradesh (Rajya Sabha Nodal District)",
-        "nameHi": "Andhra Pradesh (Rajya Sabha Nodal District)"
+        "id": "banaskantha",
+        "name": "BANASKANTHA",
+        "nameHi": "BANASKANTHA"
       },
       {
-        "id": "bapatla",
-        "name": "BAPATLA",
-        "nameHi": "BAPATLA"
+        "id": "bardoli-st",
+        "name": "BARDOLI(ST)",
+        "nameHi": "BARDOLI(ST)"
       },
       {
-        "id": "chittoor",
-        "name": "CHITTOOR",
-        "nameHi": "CHITTOOR"
+        "id": "bharuch",
+        "name": "BHARUCH",
+        "nameHi": "BHARUCH"
       },
       {
-        "id": "eluru",
-        "name": "ELURU",
-        "nameHi": "ELURU"
+        "id": "bhavnagar",
+        "name": "BHAVNAGAR",
+        "nameHi": "BHAVNAGAR"
       },
       {
-        "id": "guntur",
-        "name": "GUNTUR",
-        "nameHi": "GUNTUR"
+        "id": "chhota-udaipur-st",
+        "name": "CHHOTA UDAIPUR(ST)",
+        "nameHi": "CHHOTA UDAIPUR(ST)"
       },
       {
-        "id": "hindupur",
-        "name": "HINDUPUR",
-        "nameHi": "HINDUPUR"
+        "id": "dahod-st",
+        "name": "DAHOD(ST)",
+        "nameHi": "DAHOD(ST)"
       },
       {
-        "id": "kadapa",
-        "name": "KADAPA",
-        "nameHi": "KADAPA"
+        "id": "gandhinagar",
+        "name": "GANDHINAGAR",
+        "nameHi": "GANDHINAGAR"
       },
       {
-        "id": "kakinada",
-        "name": "KAKINADA",
-        "nameHi": "KAKINADA"
+        "id": "gujarat-rajya-sabha-nodal-district",
+        "name": "Gujarat (Rajya Sabha Nodal District)",
+        "nameHi": "Gujarat (Rajya Sabha Nodal District)"
       },
       {
-        "id": "kurnool",
-        "name": "KURNOOL",
-        "nameHi": "KURNOOL"
+        "id": "jamnagar",
+        "name": "JAMNAGAR",
+        "nameHi": "JAMNAGAR"
       },
       {
-        "id": "machilipatnam",
-        "name": "MACHILIPATNAM",
-        "nameHi": "MACHILIPATNAM"
+        "id": "junagadh",
+        "name": "JUNAGADH",
+        "nameHi": "JUNAGADH"
       },
       {
-        "id": "nandyal",
-        "name": "NANDYAL",
-        "nameHi": "NANDYAL"
+        "id": "kachchh-sc",
+        "name": "KACHCHH(SC)",
+        "nameHi": "KACHCHH(SC)"
       },
       {
-        "id": "narasapuram",
-        "name": "NARASAPURAM",
-        "nameHi": "NARASAPURAM"
+        "id": "kheda",
+        "name": "KHEDA",
+        "nameHi": "KHEDA"
       },
       {
-        "id": "narasaraopet",
-        "name": "NARASARAOPET",
-        "nameHi": "NARASARAOPET"
+        "id": "mahesana",
+        "name": "MAHESANA",
+        "nameHi": "MAHESANA"
       },
       {
-        "id": "nellore-sc",
-        "name": "NELLORE(SC)",
-        "nameHi": "NELLORE(SC)"
+        "id": "navsari",
+        "name": "NAVSARI",
+        "nameHi": "NAVSARI"
       },
       {
-        "id": "ongole",
-        "name": "ONGOLE",
-        "nameHi": "ONGOLE"
+        "id": "panchmahal",
+        "name": "PANCHMAHAL",
+        "nameHi": "PANCHMAHAL"
       },
       {
-        "id": "rajahmundry",
-        "name": "RAJAHMUNDRY",
-        "nameHi": "RAJAHMUNDRY"
+        "id": "patan",
+        "name": "PATAN",
+        "nameHi": "PATAN"
       },
       {
-        "id": "rajampet",
-        "name": "RAJAMPET",
-        "nameHi": "RAJAMPET"
+        "id": "porbandar",
+        "name": "PORBANDAR",
+        "nameHi": "PORBANDAR"
       },
       {
-        "id": "srikakulam",
-        "name": "SRIKAKULAM",
-        "nameHi": "SRIKAKULAM"
+        "id": "rajkot",
+        "name": "RAJKOT",
+        "nameHi": "RAJKOT"
       },
       {
-        "id": "tirupati-sc",
-        "name": "TIRUPATI(SC)",
-        "nameHi": "TIRUPATI(SC)"
+        "id": "sabarkantha",
+        "name": "SABARKANTHA",
+        "nameHi": "SABARKANTHA"
       },
       {
-        "id": "vijayawada",
-        "name": "VIJAYAWADA",
-        "nameHi": "VIJAYAWADA"
+        "id": "surat",
+        "name": "SURAT",
+        "nameHi": "SURAT"
       },
       {
-        "id": "visakhapatnam",
-        "name": "VISAKHAPATNAM",
-        "nameHi": "VISAKHAPATNAM"
+        "id": "surendranagar",
+        "name": "SURENDRANAGAR",
+        "nameHi": "SURENDRANAGAR"
       },
       {
-        "id": "vizianagaram",
-        "name": "VIZIANAGARAM",
-        "nameHi": "VIZIANAGARAM"
+        "id": "vadodara",
+        "name": "VADODARA",
+        "nameHi": "VADODARA"
+      },
+      {
+        "id": "valsad-st",
+        "name": "VALSAD(ST)",
+        "nameHi": "VALSAD(ST)"
       }
     ]
   },
@@ -2448,15 +2600,15 @@ export const ALL_STATES_PERFORMANCE = [
     "state": "Maharashtra",
     "stateHi": "\u092e\u0939\u093e\u0930\u093e\u0937\u094d\u091f\u094d\u0930",
     "type": "State",
-    "rank": 25,
+    "rank": 26,
     "performanceCategory": "Needs Improvement",
     "mpCount": 108,
-    "totalAllocatedCr": 1050.3,
-    "totalUtilizedCr": 591.7,
-    "utilizationPct": 56.3,
-    "worksRecommended": 11926,
-    "worksCompleted": 5817,
-    "completionPct": 48.8,
+    "totalAllocatedCr": 1062.3,
+    "totalUtilizedCr": 595.2,
+    "utilizationPct": 56.0,
+    "worksRecommended": 12065,
+    "worksCompleted": 5822,
+    "completionPct": 48.3,
     "constituencies": [
       {
         "id": "ahmednagar",
@@ -2706,158 +2858,6 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
-    "slug": "gujarat",
-    "state": "Gujarat",
-    "stateHi": "\u0917\u0941\u091c\u0930\u093e\u0924",
-    "type": "State",
-    "rank": 26,
-    "performanceCategory": "Needs Improvement",
-    "mpCount": 59,
-    "totalAllocatedCr": 612.7,
-    "totalUtilizedCr": 343.9,
-    "utilizationPct": 56.1,
-    "worksRecommended": 17420,
-    "worksCompleted": 9055,
-    "completionPct": 52.0,
-    "constituencies": [
-      {
-        "id": "ahmedabad-east",
-        "name": "AHMEDABAD EAST",
-        "nameHi": "AHMEDABAD EAST"
-      },
-      {
-        "id": "ahmedabad-west-sc",
-        "name": "AHMEDABAD WEST(SC)",
-        "nameHi": "AHMEDABAD WEST(SC)"
-      },
-      {
-        "id": "amreli",
-        "name": "AMRELI",
-        "nameHi": "AMRELI"
-      },
-      {
-        "id": "anand",
-        "name": "ANAND",
-        "nameHi": "ANAND"
-      },
-      {
-        "id": "banaskantha",
-        "name": "BANASKANTHA",
-        "nameHi": "BANASKANTHA"
-      },
-      {
-        "id": "bardoli-st",
-        "name": "BARDOLI(ST)",
-        "nameHi": "BARDOLI(ST)"
-      },
-      {
-        "id": "bharuch",
-        "name": "BHARUCH",
-        "nameHi": "BHARUCH"
-      },
-      {
-        "id": "bhavnagar",
-        "name": "BHAVNAGAR",
-        "nameHi": "BHAVNAGAR"
-      },
-      {
-        "id": "chhota-udaipur-st",
-        "name": "CHHOTA UDAIPUR(ST)",
-        "nameHi": "CHHOTA UDAIPUR(ST)"
-      },
-      {
-        "id": "dahod-st",
-        "name": "DAHOD(ST)",
-        "nameHi": "DAHOD(ST)"
-      },
-      {
-        "id": "gandhinagar",
-        "name": "GANDHINAGAR",
-        "nameHi": "GANDHINAGAR"
-      },
-      {
-        "id": "gujarat-rajya-sabha-nodal-district",
-        "name": "Gujarat (Rajya Sabha Nodal District)",
-        "nameHi": "Gujarat (Rajya Sabha Nodal District)"
-      },
-      {
-        "id": "jamnagar",
-        "name": "JAMNAGAR",
-        "nameHi": "JAMNAGAR"
-      },
-      {
-        "id": "junagadh",
-        "name": "JUNAGADH",
-        "nameHi": "JUNAGADH"
-      },
-      {
-        "id": "kachchh-sc",
-        "name": "KACHCHH(SC)",
-        "nameHi": "KACHCHH(SC)"
-      },
-      {
-        "id": "kheda",
-        "name": "KHEDA",
-        "nameHi": "KHEDA"
-      },
-      {
-        "id": "mahesana",
-        "name": "MAHESANA",
-        "nameHi": "MAHESANA"
-      },
-      {
-        "id": "navsari",
-        "name": "NAVSARI",
-        "nameHi": "NAVSARI"
-      },
-      {
-        "id": "panchmahal",
-        "name": "PANCHMAHAL",
-        "nameHi": "PANCHMAHAL"
-      },
-      {
-        "id": "patan",
-        "name": "PATAN",
-        "nameHi": "PATAN"
-      },
-      {
-        "id": "porbandar",
-        "name": "PORBANDAR",
-        "nameHi": "PORBANDAR"
-      },
-      {
-        "id": "rajkot",
-        "name": "RAJKOT",
-        "nameHi": "RAJKOT"
-      },
-      {
-        "id": "sabarkantha",
-        "name": "SABARKANTHA",
-        "nameHi": "SABARKANTHA"
-      },
-      {
-        "id": "surat",
-        "name": "SURAT",
-        "nameHi": "SURAT"
-      },
-      {
-        "id": "surendranagar",
-        "name": "SURENDRANAGAR",
-        "nameHi": "SURENDRANAGAR"
-      },
-      {
-        "id": "vadodara",
-        "name": "VADODARA",
-        "nameHi": "VADODARA"
-      },
-      {
-        "id": "valsad-st",
-        "name": "VALSAD(ST)",
-        "nameHi": "VALSAD(ST)"
-      }
-    ]
-  },
-  {
     "slug": "haryana",
     "state": "Haryana",
     "stateHi": "\u0939\u0930\u093f\u092f\u093e\u0923\u093e",
@@ -2865,12 +2865,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 27,
     "performanceCategory": "Needs Improvement",
     "mpCount": 24,
-    "totalAllocatedCr": 216.1,
-    "totalUtilizedCr": 115.6,
-    "utilizationPct": 53.5,
-    "worksRecommended": 4040,
-    "worksCompleted": 1427,
-    "completionPct": 35.3,
+    "totalAllocatedCr": 219.1,
+    "totalUtilizedCr": 116.2,
+    "utilizationPct": 53.0,
+    "worksRecommended": 4106,
+    "worksCompleted": 1429,
+    "completionPct": 34.8,
     "constituencies": [
       {
         "id": "ambala-sc",
@@ -2937,12 +2937,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 28,
     "performanceCategory": "Needs Improvement",
     "mpCount": 40,
-    "totalAllocatedCr": 459.3,
-    "totalUtilizedCr": 239.4,
-    "utilizationPct": 52.1,
-    "worksRecommended": 11312,
-    "worksCompleted": 5369,
-    "completionPct": 47.5,
+    "totalAllocatedCr": 464.5,
+    "totalUtilizedCr": 243.8,
+    "utilizationPct": 52.5,
+    "worksRecommended": 11458,
+    "worksCompleted": 5375,
+    "completionPct": 46.9,
     "constituencies": [
       {
         "id": "adilabad-st",
@@ -3044,12 +3044,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 29,
     "performanceCategory": "Needs Improvement",
     "mpCount": 18,
-    "totalAllocatedCr": 161.5,
-    "totalUtilizedCr": 79.6,
-    "utilizationPct": 49.3,
-    "worksRecommended": 1395,
-    "worksCompleted": 735,
-    "completionPct": 52.7,
+    "totalAllocatedCr": 164.6,
+    "totalUtilizedCr": 83.1,
+    "utilizationPct": 50.5,
+    "worksRecommended": 1419,
+    "worksCompleted": 740,
+    "completionPct": 52.1,
     "constituencies": [
       {
         "id": "chandini-chowk",
@@ -3101,12 +3101,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 30,
     "performanceCategory": "Needs Improvement",
     "mpCount": 51,
-    "totalAllocatedCr": 615.3,
-    "totalUtilizedCr": 280.4,
-    "utilizationPct": 45.6,
-    "worksRecommended": 9686,
-    "worksCompleted": 4542,
-    "completionPct": 46.9,
+    "totalAllocatedCr": 620.1,
+    "totalUtilizedCr": 285.3,
+    "utilizationPct": 46.0,
+    "worksRecommended": 9751,
+    "worksCompleted": 4615,
+    "completionPct": 47.3,
     "constituencies": [
       {
         "id": "alappuzha",
@@ -3216,18 +3216,45 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
+    "slug": "puducherry",
+    "state": "Puducherry",
+    "stateHi": "\u092a\u0941\u0921\u0941\u091a\u0947\u0930\u0940",
+    "type": "Union Territory",
+    "rank": 31,
+    "performanceCategory": "Needs Improvement",
+    "mpCount": 3,
+    "totalAllocatedCr": 53.5,
+    "totalUtilizedCr": 24.1,
+    "utilizationPct": 45.0,
+    "worksRecommended": 261,
+    "worksCompleted": 92,
+    "completionPct": 35.2,
+    "constituencies": [
+      {
+        "id": "puducherry",
+        "name": "Puducherry",
+        "nameHi": "Puducherry"
+      },
+      {
+        "id": "puducherry-rajya-sabha-nodal-district",
+        "name": "Puducherry (Rajya Sabha Nodal District)",
+        "nameHi": "Puducherry (Rajya Sabha Nodal District)"
+      }
+    ]
+  },
+  {
     "slug": "jammu-kashmir",
     "state": "Jammu & Kashmir",
     "stateHi": "\u091c\u092e\u094d\u092e\u0942 \u0914\u0930 \u0915\u0936\u094d\u092e\u0940\u0930",
     "type": "Union Territory",
-    "rank": 31,
+    "rank": 32,
     "performanceCategory": "Needs Improvement",
     "mpCount": 13,
-    "totalAllocatedCr": 118.0,
-    "totalUtilizedCr": 53.5,
-    "utilizationPct": 45.3,
-    "worksRecommended": 2536,
-    "worksCompleted": 1274,
+    "totalAllocatedCr": 122.9,
+    "totalUtilizedCr": 54.5,
+    "utilizationPct": 44.3,
+    "worksRecommended": 2543,
+    "worksCompleted": 1276,
     "completionPct": 50.2,
     "constituencies": [
       {
@@ -3263,33 +3290,6 @@ export const ALL_STATES_PERFORMANCE = [
     ]
   },
   {
-    "slug": "puducherry",
-    "state": "Puducherry",
-    "stateHi": "\u092a\u0941\u0921\u0941\u091a\u0947\u0930\u0940",
-    "type": "Union Territory",
-    "rank": 32,
-    "performanceCategory": "Needs Improvement",
-    "mpCount": 3,
-    "totalAllocatedCr": 53.5,
-    "totalUtilizedCr": 23.7,
-    "utilizationPct": 44.4,
-    "worksRecommended": 261,
-    "worksCompleted": 92,
-    "completionPct": 35.2,
-    "constituencies": [
-      {
-        "id": "puducherry",
-        "name": "Puducherry",
-        "nameHi": "Puducherry"
-      },
-      {
-        "id": "puducherry-rajya-sabha-nodal-district",
-        "name": "Puducherry (Rajya Sabha Nodal District)",
-        "nameHi": "Puducherry (Rajya Sabha Nodal District)"
-      }
-    ]
-  },
-  {
     "slug": "odisha",
     "state": "Odisha",
     "stateHi": "\u0913\u0921\u093f\u0936\u093e",
@@ -3297,12 +3297,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 33,
     "performanceCategory": "Needs Improvement",
     "mpCount": 51,
-    "totalAllocatedCr": 490.0,
-    "totalUtilizedCr": 212.2,
-    "utilizationPct": 43.3,
-    "worksRecommended": 13723,
-    "worksCompleted": 4847,
-    "completionPct": 35.3,
+    "totalAllocatedCr": 494.9,
+    "totalUtilizedCr": 215.8,
+    "utilizationPct": 43.6,
+    "worksRecommended": 13956,
+    "worksCompleted": 4877,
+    "completionPct": 34.9,
     "constituencies": [
       {
         "id": "aska",
@@ -3424,12 +3424,12 @@ export const ALL_STATES_PERFORMANCE = [
     "rank": 34,
     "performanceCategory": "Needs Improvement",
     "mpCount": 5,
-    "totalAllocatedCr": 60.3,
-    "totalUtilizedCr": 25.7,
-    "utilizationPct": 42.6,
-    "worksRecommended": 430,
+    "totalAllocatedCr": 62.1,
+    "totalUtilizedCr": 26.4,
+    "utilizationPct": 42.5,
+    "worksRecommended": 436,
     "worksCompleted": 122,
-    "completionPct": 28.4,
+    "completionPct": 28.0,
     "constituencies": [
       {
         "id": "goa-rajya-sabha-nodal-district",
@@ -3484,11 +3484,11 @@ export const ALL_STATES_PERFORMANCE = [
     "performanceCategory": "Needs Improvement",
     "mpCount": 2,
     "totalAllocatedCr": 31.3,
-    "totalUtilizedCr": 1.0,
-    "utilizationPct": 3.1,
+    "totalUtilizedCr": 1.3,
+    "utilizationPct": 4.0,
     "worksRecommended": 72,
-    "worksCompleted": 2,
-    "completionPct": 2.8,
+    "worksCompleted": 3,
+    "completionPct": 4.2,
     "constituencies": [
       {
         "id": "dadra-nagar-haveli-st",
@@ -3511,12 +3511,12 @@ export const ALL_STATES_PERFORMANCE = [
 
 export const getNationalPerformanceSummary = () => ({
   "totalStates": 36,
-  "totalAllocatedCr": 13202.3,
-  "totalUtilizedCr": 8648.0,
-  "totalCompletedWorks": 117090,
-  "avgUtilizationPct": 62.4,
-  "highPerformersCount": 5,
-  "avgPerformersCount": 7,
+  "totalAllocatedCr": 13367.8,
+  "totalUtilizedCr": 8736.1,
+  "totalCompletedWorks": 118094,
+  "avgUtilizationPct": 62.5,
+  "highPerformersCount": 7,
+  "avgPerformersCount": 5,
   "needsImprovementCount": 24
 });
 

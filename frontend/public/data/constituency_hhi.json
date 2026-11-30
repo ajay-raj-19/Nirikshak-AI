@@ -3,56 +3,56 @@
     "constituency_id": -129,
     "constituency_name": "Telangana (Rajya Sabha Nodal District)",
     "state_name": "Telangana",
-    "hhi": 285.47,
-    "total_vendors": 145,
-    "total_funds": 250788213.0,
+    "hhi": 275.84,
+    "total_vendors": 148,
+    "total_funds": 259920686.0,
     "is_monopoly": false,
     "dominant_vendor": "SANTRIX CONSTRUCTIONS",
-    "dominant_vendor_share": 13.45
+    "dominant_vendor_share": 12.97
   },
   {
     "constituency_id": -36,
     "constituency_name": "Kerala (Rajya Sabha Nodal District)",
     "state_name": "Kerala",
-    "hhi": 121.17,
-    "total_vendors": 416,
-    "total_funds": 522144651.0,
+    "hhi": 120.0,
+    "total_vendors": 422,
+    "total_funds": 539544415.0,
     "is_monopoly": false,
     "dominant_vendor": "TATA MOTORS",
-    "dominant_vendor_share": 5.22
+    "dominant_vendor_share": 5.06
   },
   {
     "constituency_id": -34,
     "constituency_name": "West Bengal (Rajya Sabha Nodal District)",
     "state_name": "West Bengal",
-    "hhi": 1697.4,
-    "total_vendors": 55,
-    "total_funds": 497069005.0,
+    "hhi": 1688.58,
+    "total_vendors": 56,
+    "total_funds": 498396071.0,
     "is_monopoly": false,
     "dominant_vendor": "KHIVRAJ MOTORS",
-    "dominant_vendor_share": 30.46
+    "dominant_vendor_share": 30.38
   },
   {
     "constituency_id": -33,
     "constituency_name": "Uttar Pradesh (Rajya Sabha Nodal District)",
     "state_name": "Uttar Pradesh",
-    "hhi": 129.63,
-    "total_vendors": 508,
-    "total_funds": 3474876447.71,
+    "hhi": 129.4,
+    "total_vendors": 512,
+    "total_funds": 3502855479.71,
     "is_monopoly": false,
     "dominant_vendor": "HIDAYA QIRAT ENTERPRISES",
-    "dominant_vendor_share": 5.37
+    "dominant_vendor_share": 5.34
   },
   {
     "constituency_id": -32,
     "constituency_name": "Uttarakhand (Rajya Sabha Nodal District)",
     "state_name": "Uttarakhand",
-    "hhi": 304.02,
-    "total_vendors": 285,
-    "total_funds": 263341402.82,
+    "hhi": 306.84,
+    "total_vendors": 284,
+    "total_funds": 263528547.82,
     "is_monopoly": false,
     "dominant_vendor": "Manju Choudhary",
-    "dominant_vendor_share": 11.52
+    "dominant_vendor_share": 11.51
   },
   {
     "constituency_id": -31,
@@ -69,45 +69,45 @@
     "constituency_id": -30,
     "constituency_name": "Tamil Nadu (Rajya Sabha Nodal District)",
     "state_name": "Tamil Nadu",
-    "hhi": 578.75,
-    "total_vendors": 234,
-    "total_funds": 1077513692.0,
+    "hhi": 574.16,
+    "total_vendors": 235,
+    "total_funds": 1081917892.0,
     "is_monopoly": false,
     "dominant_vendor": "LUCKY ASSOCIATES",
-    "dominant_vendor_share": 16.93
+    "dominant_vendor_share": 16.86
   },
   {
     "constituency_id": -29,
     "constituency_name": "Sikkim (Rajya Sabha Nodal District)",
     "state_name": "Sikkim",
-    "hhi": 1087.08,
+    "hhi": 1112.36,
     "total_vendors": 33,
-    "total_funds": 128863330.0,
+    "total_funds": 131863092.0,
     "is_monopoly": false,
-    "dominant_vendor": "ASSISTANT ENGINEER ZILLA PANCHAYAT OFFICE",
-    "dominant_vendor_share": 17.09
+    "dominant_vendor": "Vendor 100090",
+    "dominant_vendor_share": 17.44
   },
   {
     "constituency_id": -28,
     "constituency_name": "Rajasthan (Rajya Sabha Nodal District)",
     "state_name": "Rajasthan",
-    "hhi": 48.15,
-    "total_vendors": 1085,
-    "total_funds": 583329286.1,
+    "hhi": 47.65,
+    "total_vendors": 1090,
+    "total_funds": 586993024.12,
     "is_monopoly": false,
     "dominant_vendor": "HUKAM SINGH CONSTRUCTION COMPANY",
-    "dominant_vendor_share": 2.34
+    "dominant_vendor_share": 2.32
   },
   {
     "constituency_id": -27,
     "constituency_name": "Gujarat (Rajya Sabha Nodal District)",
     "state_name": "Gujarat",
-    "hhi": 205.02,
-    "total_vendors": 367,
-    "total_funds": 305540072.0,
+    "hhi": 193.73,
+    "total_vendors": 380,
+    "total_funds": 316363829.0,
     "is_monopoly": false,
     "dominant_vendor": "CONNECTWAVE INTEGRATIONS PVT LTD",
-    "dominant_vendor_share": 12.29
+    "dominant_vendor_share": 11.87
   },
   {
     "constituency_id": -26,
@@ -124,122 +124,122 @@
     "constituency_id": -25,
     "constituency_name": "Odisha (Rajya Sabha Nodal District)",
     "state_name": "Odisha",
-    "hhi": 183.07,
-    "total_vendors": 258,
-    "total_funds": 232670624.0,
+    "hhi": 187.25,
+    "total_vendors": 263,
+    "total_funds": 238435473.0,
     "is_monopoly": false,
     "dominant_vendor": "Vendor 56058",
-    "dominant_vendor_share": 8.17
+    "dominant_vendor_share": 8.68
   },
   {
     "constituency_id": -24,
     "constituency_name": "Nagaland (Rajya Sabha Nodal District)",
     "state_name": "Nagaland",
-    "hhi": 448.52,
-    "total_vendors": 71,
-    "total_funds": 204843000.0,
+    "hhi": 446.32,
+    "total_vendors": 72,
+    "total_funds": 205363000.0,
     "is_monopoly": false,
     "dominant_vendor": "Y C Chingkap Konyak",
-    "dominant_vendor_share": 12.2
+    "dominant_vendor_share": 12.17
   },
   {
     "constituency_id": -22,
     "constituency_name": "Manipur (Rajya Sabha Nodal District)",
     "state_name": "Manipur",
-    "hhi": 4281.62,
+    "hhi": 4145.21,
     "total_vendors": 4,
-    "total_funds": 29072395.0,
+    "total_funds": 30122395.0,
     "is_monopoly": true,
     "dominant_vendor": "Vendor 96932",
-    "dominant_vendor_share": 58.52
+    "dominant_vendor_share": 57.47
   },
   {
     "constituency_id": -21,
     "constituency_name": "Maharashtra (Rajya Sabha Nodal District)",
     "state_name": "Maharashtra",
-    "hhi": 152.61,
-    "total_vendors": 264,
-    "total_funds": 599693023.66,
+    "hhi": 151.26,
+    "total_vendors": 265,
+    "total_funds": 603641440.66,
     "is_monopoly": false,
     "dominant_vendor": "Kolte Patil Developer",
-    "dominant_vendor_share": 5.81
+    "dominant_vendor_share": 5.77
   },
   {
     "constituency_id": -20,
     "constituency_name": "Madhya Pradesh (Rajya Sabha Nodal District)",
     "state_name": "Madhya Pradesh",
-    "hhi": 74.24,
-    "total_vendors": 643,
-    "total_funds": 674939808.64,
+    "hhi": 73.8,
+    "total_vendors": 650,
+    "total_funds": 683726511.64,
     "is_monopoly": false,
     "dominant_vendor": "NATIONAL ENGINEERING WORKS",
-    "dominant_vendor_share": 3.91
+    "dominant_vendor_share": 4.01
   },
   {
     "constituency_id": -18,
     "constituency_name": "Karnataka (Rajya Sabha Nodal District)",
     "state_name": "Karnataka",
-    "hhi": 577.05,
-    "total_vendors": 167,
-    "total_funds": 756024727.8199999,
+    "hhi": 594.34,
+    "total_vendors": 170,
+    "total_funds": 766674526.8199999,
     "is_monopoly": false,
     "dominant_vendor": "KRIDL BHUSIRI ACCOUNT WORKS",
-    "dominant_vendor_share": 17.63
+    "dominant_vendor_share": 18.31
   },
   {
     "constituency_id": -17,
     "constituency_name": "Jharkhand (Rajya Sabha Nodal District)",
     "state_name": "Jharkhand",
-    "hhi": 1300.15,
+    "hhi": 1300.32,
     "total_vendors": 36,
-    "total_funds": 515485626.72,
+    "total_funds": 515985626.72,
     "is_monopoly": false,
     "dominant_vendor": "Junior Engineer Zila Parishad Prashant Kumar",
-    "dominant_vendor_share": 24.65
+    "dominant_vendor_share": 24.62
   },
   {
     "constituency_id": -16,
     "constituency_name": "Jammu And Kashmir (Rajya Sabha Nodal District)",
     "state_name": "Jammu And Kashmir",
-    "hhi": 2308.56,
-    "total_vendors": 27,
-    "total_funds": 136253056.0,
+    "hhi": 2241.8,
+    "total_vendors": 31,
+    "total_funds": 138298907.22,
     "is_monopoly": false,
     "dominant_vendor": "RMK ENTERPRISES",
-    "dominant_vendor_share": 42.45
+    "dominant_vendor_share": 41.82
   },
   {
     "constituency_id": -15,
     "constituency_name": "Himachal Pradesh (Rajya Sabha Nodal District)",
     "state_name": "Himachal Pradesh",
-    "hhi": 171.9,
-    "total_vendors": 359,
-    "total_funds": 222259926.04,
+    "hhi": 168.59,
+    "total_vendors": 363,
+    "total_funds": 225624239.04,
     "is_monopoly": false,
     "dominant_vendor": "Universal Press",
-    "dominant_vendor_share": 5.35
+    "dominant_vendor_share": 5.27
   },
   {
     "constituency_id": -14,
     "constituency_name": "Haryana (Rajya Sabha Nodal District)",
     "state_name": "Haryana",
-    "hhi": 274.51,
-    "total_vendors": 104,
-    "total_funds": 55915571.0,
+    "hhi": 270.06,
+    "total_vendors": 105,
+    "total_funds": 56463976.0,
     "is_monopoly": false,
     "dominant_vendor": "THE BARTA CO OP  L AND C SOCIETY",
-    "dominant_vendor_share": 7.19
+    "dominant_vendor_share": 7.12
   },
   {
     "constituency_id": -13,
     "constituency_name": "Mizoram (Rajya Sabha Nodal District)",
     "state_name": "Mizoram",
-    "hhi": 1472.3,
-    "total_vendors": 8,
-    "total_funds": 7350000.0,
+    "hhi": 1378.58,
+    "total_vendors": 10,
+    "total_funds": 7612500.0,
     "is_monopoly": false,
     "dominant_vendor": "Vendor 99516",
-    "dominant_vendor_share": 25.51
+    "dominant_vendor_share": 24.63
   },
   {
     "constituency_id": -12,
@@ -256,86 +256,86 @@
     "constituency_id": -11,
     "constituency_name": "Delhi (Rajya Sabha Nodal District)",
     "state_name": "Delhi",
-    "hhi": 558.15,
-    "total_vendors": 62,
-    "total_funds": 69112786.0,
+    "hhi": 537.31,
+    "total_vendors": 64,
+    "total_funds": 70583623.0,
     "is_monopoly": false,
     "dominant_vendor": "BANSAL ELECTRIC STORE",
-    "dominant_vendor_share": 13.92
+    "dominant_vendor_share": 13.63
   },
   {
     "constituency_id": -8,
     "constituency_name": "Chhattisgarh (Rajya Sabha Nodal District)",
     "state_name": "Chhattisgarh",
-    "hhi": 432.23,
-    "total_vendors": 146,
-    "total_funds": 292097253.0,
+    "hhi": 443.63,
+    "total_vendors": 148,
+    "total_funds": 296844739.0,
     "is_monopoly": false,
     "dominant_vendor": "STARCARE ENTERPRISES LLP",
-    "dominant_vendor_share": 12.03
+    "dominant_vendor_share": 12.85
   },
   {
     "constituency_id": -7,
     "constituency_name": "Chandigarh (Rajya Sabha Nodal District)",
     "state_name": "Chandigarh",
-    "hhi": 864.28,
-    "total_vendors": 31,
-    "total_funds": 9646043.0,
+    "hhi": 793.97,
+    "total_vendors": 32,
+    "total_funds": 10210956.0,
     "is_monopoly": false,
     "dominant_vendor": "Sohan Lal Mehta",
-    "dominant_vendor_share": 21.73
+    "dominant_vendor_share": 20.53
   },
   {
     "constituency_id": -6,
     "constituency_name": "Bihar (Rajya Sabha Nodal District)",
     "state_name": "Bihar",
-    "hhi": 399.72,
-    "total_vendors": 203,
-    "total_funds": 1313789225.82,
+    "hhi": 394.05,
+    "total_vendors": 206,
+    "total_funds": 1323817946.82,
     "is_monopoly": false,
     "dominant_vendor": "ASSISTANT ENGINEER PATNA SAHIB",
-    "dominant_vendor_share": 11.24
+    "dominant_vendor_share": 11.16
   },
   {
     "constituency_id": -5,
     "constituency_name": "Assam (Rajya Sabha Nodal District)",
     "state_name": "Assam",
-    "hhi": 124.37,
-    "total_vendors": 186,
-    "total_funds": 295715839.44,
+    "hhi": 130.71,
+    "total_vendors": 188,
+    "total_funds": 306190664.44,
     "is_monopoly": false,
     "dominant_vendor": "MS Dwithun Basumatary Enterprise",
-    "dominant_vendor_share": 5.87
+    "dominant_vendor_share": 5.67
   },
   {
     "constituency_id": -2,
     "constituency_name": "Andhra Pradesh (Rajya Sabha Nodal District)",
     "state_name": "Andhra Pradesh",
-    "hhi": 146.91,
-    "total_vendors": 195,
-    "total_funds": 413205328.0,
+    "hhi": 145.78,
+    "total_vendors": 197,
+    "total_funds": 415283536.0,
     "is_monopoly": false,
     "dominant_vendor": "SRI NELCO ENTERPRISES",
-    "dominant_vendor_share": 6.44
+    "dominant_vendor_share": 6.4
   },
   {
     "constituency_id": -1,
     "constituency_name": "Punjab (Rajya Sabha Nodal District)",
     "state_name": "Punjab",
-    "hhi": 106.81,
-    "total_vendors": 1083,
-    "total_funds": 646866743.08,
+    "hhi": 104.48,
+    "total_vendors": 1086,
+    "total_funds": 658972500.08,
     "is_monopoly": false,
     "dominant_vendor": "Satnam Process Engineering",
-    "dominant_vendor_share": 4.45
+    "dominant_vendor_share": 4.36
   },
   {
     "constituency_id": 1,
     "constituency_name": "ANDAMAN AND NICOBAR ISLANDS",
     "state_name": "Andaman And Nicobar Islands",
-    "hhi": 497.0,
-    "total_vendors": 43,
-    "total_funds": 131175966.0,
+    "hhi": 496.99,
+    "total_vendors": 44,
+    "total_funds": 131177166.0,
     "is_monopoly": false,
     "dominant_vendor": "Palash Kanti Roy",
     "dominant_vendor_share": 10.79
@@ -344,42 +344,42 @@
     "constituency_id": 2,
     "constituency_name": "ANAKAPALLE",
     "state_name": "Andhra Pradesh",
-    "hhi": 18.97,
-    "total_vendors": 1794,
-    "total_funds": 3039710470.22,
+    "hhi": 19.15,
+    "total_vendors": 1812,
+    "total_funds": 3084600717.22,
     "is_monopoly": false,
     "dominant_vendor": "K RAMESH BABU",
-    "dominant_vendor_share": 1.38
+    "dominant_vendor_share": 1.36
   },
   {
     "constituency_id": 28,
     "constituency_name": "ARUNACHAL WEST",
     "state_name": "Arunachal Pradesh",
-    "hhi": 84.99,
-    "total_vendors": 460,
-    "total_funds": 409337564.0,
+    "hhi": 90.07,
+    "total_vendors": 464,
+    "total_funds": 417052656.0,
     "is_monopoly": false,
     "dominant_vendor": "C P ENTERPRISE",
-    "dominant_vendor_share": 4.61
+    "dominant_vendor_share": 5.04
   },
   {
     "constituency_id": 30,
     "constituency_name": "BARPETA",
     "state_name": "Assam",
-    "hhi": 36.32,
-    "total_vendors": 1796,
-    "total_funds": 1706672625.89,
+    "hhi": 36.33,
+    "total_vendors": 1812,
+    "total_funds": 1703939197.89,
     "is_monopoly": false,
     "dominant_vendor": "Aradhya Agency",
-    "dominant_vendor_share": 3.0
+    "dominant_vendor_share": 3.01
   },
   {
     "constituency_id": 44,
     "constituency_name": "ARARIA",
     "state_name": "Bihar",
-    "hhi": 131.65,
-    "total_vendors": 868,
-    "total_funds": 8960200129.9,
+    "hhi": 131.32,
+    "total_vendors": 867,
+    "total_funds": 8984884800.9,
     "is_monopoly": false,
     "dominant_vendor": "R K Construction",
     "dominant_vendor_share": 5.31
@@ -388,133 +388,133 @@
     "constituency_id": 84,
     "constituency_name": "CHANDIGARH",
     "state_name": "Chandigarh",
-    "hhi": 350.37,
-    "total_vendors": 97,
-    "total_funds": 87011522.97,
+    "hhi": 341.75,
+    "total_vendors": 99,
+    "total_funds": 88991201.97,
     "is_monopoly": false,
     "dominant_vendor": "FORCE MOTORS LIMITED",
-    "dominant_vendor_share": 8.72
+    "dominant_vendor_share": 8.52
   },
   {
     "constituency_id": 85,
     "constituency_name": "RAIGARH(ST)",
     "state_name": "Chhattisgarh",
-    "hhi": 15.13,
-    "total_vendors": 2053,
-    "total_funds": 1488213279.13,
+    "hhi": 14.91,
+    "total_vendors": 2079,
+    "total_funds": 1508238931.13,
     "is_monopoly": false,
     "dominant_vendor": "Abhishek Enterprises",
-    "dominant_vendor_share": 1.27
+    "dominant_vendor_share": 1.25
   },
   {
     "constituency_id": 97,
     "constituency_name": "DAMAN and DIU",
     "state_name": "The Dadra And Nagar Haveli And Daman And Diu",
-    "hhi": 4856.09,
-    "total_vendors": 12,
-    "total_funds": 9576633.0,
+    "hhi": 3308.82,
+    "total_vendors": 13,
+    "total_funds": 12576633.0,
     "is_monopoly": true,
     "dominant_vendor": "VE Commercial Vehicles Ltd",
-    "dominant_vendor_share": 64.4
+    "dominant_vendor_share": 49.04
   },
   {
     "constituency_id": 98,
     "constituency_name": "NORTH WEST DELHI(SC)",
     "state_name": "Delhi",
-    "hhi": 509.06,
-    "total_vendors": 116,
-    "total_funds": 726899882.0,
+    "hhi": 598.82,
+    "total_vendors": 117,
+    "total_funds": 760575593.0,
     "is_monopoly": false,
     "dominant_vendor": "Central Electronics Limited",
-    "dominant_vendor_share": 15.39
+    "dominant_vendor_share": 18.64
   },
   {
     "constituency_id": 105,
     "constituency_name": "SOUTH GOA",
     "state_name": "Goa",
-    "hhi": 653.8,
-    "total_vendors": 53,
-    "total_funds": 204347313.31,
+    "hhi": 620.26,
+    "total_vendors": 57,
+    "total_funds": 211707101.31,
     "is_monopoly": false,
     "dominant_vendor": "A S ENTERPRISES",
-    "dominant_vendor_share": 16.17
+    "dominant_vendor_share": 15.6
   },
   {
     "constituency_id": 107,
     "constituency_name": "BANASKANTHA",
     "state_name": "Gujarat",
-    "hhi": 12.03,
-    "total_vendors": 5642,
-    "total_funds": 3133783378.22,
+    "hhi": 11.8,
+    "total_vendors": 5693,
+    "total_funds": 3183313267.22,
     "is_monopoly": false,
     "dominant_vendor": "PARSHVAGEE INFRA PRIVATE LIMITED",
-    "dominant_vendor_share": 1.92
+    "dominant_vendor_share": 1.89
   },
   {
     "constituency_id": 133,
     "constituency_name": "SONEPAT",
     "state_name": "Haryana",
-    "hhi": 34.71,
-    "total_vendors": 1336,
-    "total_funds": 1100540846.5,
+    "hhi": 34.03,
+    "total_vendors": 1350,
+    "total_funds": 1105515387.5,
     "is_monopoly": false,
     "dominant_vendor": "Bimla Automobiles",
-    "dominant_vendor_share": 2.38
+    "dominant_vendor_share": 2.37
   },
   {
     "constituency_id": 143,
     "constituency_name": "HAMIRPUR_HP",
     "state_name": "Himachal Pradesh",
-    "hhi": 49.04,
-    "total_vendors": 1231,
-    "total_funds": 542218737.0,
+    "hhi": 48.18,
+    "total_vendors": 1258,
+    "total_funds": 548412618.0,
     "is_monopoly": false,
     "dominant_vendor": "Block Development  Office Rampur  Lok Sabha",
-    "dominant_vendor_share": 1.64
+    "dominant_vendor_share": 1.62
   },
   {
     "constituency_id": 147,
     "constituency_name": "ANANTNAG",
     "state_name": "Jammu And Kashmir",
-    "hhi": 42.98,
-    "total_vendors": 706,
-    "total_funds": 398316507.0,
+    "hhi": 42.32,
+    "total_vendors": 716,
+    "total_funds": 406224827.0,
     "is_monopoly": false,
     "dominant_vendor": "Vikram Enterprises",
-    "dominant_vendor_share": 1.97
+    "dominant_vendor_share": 1.93
   },
   {
     "constituency_id": 152,
     "constituency_name": "HAZARIBAGH",
     "state_name": "Jharkhand",
-    "hhi": 263.14,
+    "hhi": 263.16,
     "total_vendors": 103,
-    "total_funds": 1765510992.51,
+    "total_funds": 1767369737.51,
     "is_monopoly": false,
     "dominant_vendor": "SITA RAM PATEL",
-    "dominant_vendor_share": 5.42
+    "dominant_vendor_share": 5.41
   },
   {
     "constituency_id": 166,
     "constituency_name": "BANGALORE RURAL",
     "state_name": "Karnataka",
-    "hhi": 264.49,
-    "total_vendors": 2240,
-    "total_funds": 3324260313.13,
+    "hhi": 261.62,
+    "total_vendors": 2254,
+    "total_funds": 3360636211.47,
     "is_monopoly": false,
     "dominant_vendor": "KRIDL BHUSIRI ACCOUNT WORKS",
-    "dominant_vendor_share": 14.71
+    "dominant_vendor_share": 14.6
   },
   {
     "constituency_id": 194,
     "constituency_name": "KANNUR",
     "state_name": "Kerala",
-    "hhi": 134.63,
-    "total_vendors": 1237,
-    "total_funds": 2281860460.41,
+    "hhi": 132.85,
+    "total_vendors": 1255,
+    "total_funds": 2313521536.41,
     "is_monopoly": false,
     "dominant_vendor": "M S Communication",
-    "dominant_vendor_share": 5.35
+    "dominant_vendor_share": 5.28
   },
   {
     "constituency_id": 214,
@@ -531,31 +531,31 @@
     "constituency_id": 215,
     "constituency_name": "LAKSHADWEEP(ST)",
     "state_name": "Lakshadweep",
-    "hhi": 1913.7,
-    "total_vendors": 53,
-    "total_funds": 235421373.0,
+    "hhi": 1908.48,
+    "total_vendors": 54,
+    "total_funds": 235744193.0,
     "is_monopoly": false,
     "dominant_vendor": "Director Medical and Health Services",
-    "dominant_vendor_share": 36.95
+    "dominant_vendor_share": 36.89
   },
   {
     "constituency_id": 216,
     "constituency_name": "BETUL(ST)",
     "state_name": "Madhya Pradesh",
-    "hhi": 49.45,
-    "total_vendors": 5047,
-    "total_funds": 3932195465.89,
+    "hhi": 48.6,
+    "total_vendors": 5120,
+    "total_funds": 3980224780.89,
     "is_monopoly": false,
     "dominant_vendor": "MP Agro Biaora",
-    "dominant_vendor_share": 2.69
+    "dominant_vendor_share": 2.65
   },
   {
     "constituency_id": 245,
     "constituency_name": "RAVER",
     "state_name": "Maharashtra",
-    "hhi": 9.4,
-    "total_vendors": 3451,
-    "total_funds": 5317039800.37,
+    "hhi": 9.33,
+    "total_vendors": 3473,
+    "total_funds": 5348361185.37,
     "is_monopoly": false,
     "dominant_vendor": "Finance ZP",
     "dominant_vendor_share": 0.78
@@ -564,165 +564,165 @@
     "constituency_id": 293,
     "constituency_name": "OUTER MANIPUR(ST)",
     "state_name": "Manipur",
-    "hhi": 1456.75,
-    "total_vendors": 87,
-    "total_funds": 357462331.0,
+    "hhi": 1434.15,
+    "total_vendors": 88,
+    "total_funds": 370562331.0,
     "is_monopoly": false,
     "dominant_vendor": "PS ENTERPRISES",
-    "dominant_vendor_share": 25.81
+    "dominant_vendor_share": 24.9
   },
   {
     "constituency_id": 295,
     "constituency_name": "TURA",
     "state_name": "Meghalaya",
-    "hhi": 83.6,
-    "total_vendors": 899,
-    "total_funds": 333355000.0,
+    "hhi": 94.02,
+    "total_vendors": 900,
+    "total_funds": 337255000.0,
     "is_monopoly": false,
     "dominant_vendor": "Aiok M Sangma",
-    "dominant_vendor_share": 7.99
+    "dominant_vendor_share": 8.64
   },
   {
     "constituency_id": 297,
     "constituency_name": "MIZORAM (ST)",
     "state_name": "Mizoram",
-    "hhi": 76.87,
-    "total_vendors": 226,
-    "total_funds": 175531729.0,
+    "hhi": 72.86,
+    "total_vendors": 252,
+    "total_funds": 180919229.0,
     "is_monopoly": false,
     "dominant_vendor": "TUIKUAL NORTH LOCAL COUNCIL",
-    "dominant_vendor_share": 2.85
+    "dominant_vendor_share": 2.76
   },
   {
     "constituency_id": 298,
     "constituency_name": "NAGALAND",
     "state_name": "Nagaland",
-    "hhi": 726.69,
-    "total_vendors": 63,
-    "total_funds": 188650000.0,
+    "hhi": 719.32,
+    "total_vendors": 64,
+    "total_funds": 189650000.0,
     "is_monopoly": false,
     "dominant_vendor": "Millennium Construction",
-    "dominant_vendor_share": 18.29
+    "dominant_vendor_share": 18.19
   },
   {
     "constituency_id": 299,
     "constituency_name": "CUTTACK",
     "state_name": "Odisha",
-    "hhi": 25.8,
-    "total_vendors": 2564,
-    "total_funds": 1889523810.0,
+    "hhi": 25.18,
+    "total_vendors": 2593,
+    "total_funds": 1919940730.0,
     "is_monopoly": false,
     "dominant_vendor": "TAPAN KUMAR MAJHI JE",
-    "dominant_vendor_share": 2.38
+    "dominant_vendor_share": 2.34
   },
   {
     "constituency_id": 321,
     "constituency_name": "BHATINDA",
     "state_name": "Punjab",
-    "hhi": 52.7,
-    "total_vendors": 3079,
-    "total_funds": 905989479.88,
+    "hhi": 53.92,
+    "total_vendors": 3111,
+    "total_funds": 937705901.88,
     "is_monopoly": false,
-    "dominant_vendor": "The Gill Sehkari Kirat te Ussari Sabha Ltd",
-    "dominant_vendor_share": 3.05
+    "dominant_vendor": "GILL TRADING COMPANY",
+    "dominant_vendor_share": 3.11
   },
   {
     "constituency_id": 334,
     "constituency_name": "AJMER",
     "state_name": "Rajasthan",
-    "hhi": 28.68,
-    "total_vendors": 11140,
-    "total_funds": 2846854432.36,
+    "hhi": 28.56,
+    "total_vendors": 11145,
+    "total_funds": 2856036938.36,
     "is_monopoly": false,
     "dominant_vendor": "rajasthan state coopretive marketing federation ltd jaipur",
-    "dominant_vendor_share": 4.72
+    "dominant_vendor_share": 4.71
   },
   {
     "constituency_id": 359,
     "constituency_name": "SIKKIM",
     "state_name": "Sikkim",
-    "hhi": 369.53,
+    "hhi": 369.08,
     "total_vendors": 96,
-    "total_funds": 227737445.0,
+    "total_funds": 227985439.0,
     "is_monopoly": false,
     "dominant_vendor": "SHIV SHAKTI FURNITURE",
-    "dominant_vendor_share": 10.91
+    "dominant_vendor_share": 10.9
   },
   {
     "constituency_id": 360,
     "constituency_name": "TIRUNELVELI",
     "state_name": "Tamil Nadu",
-    "hhi": 17.33,
-    "total_vendors": 2618,
-    "total_funds": 6426969057.34,
+    "hhi": 17.18,
+    "total_vendors": 2630,
+    "total_funds": 6486626761.34,
     "is_monopoly": false,
     "dominant_vendor": "T S SOLAR POWER SYSTEM",
-    "dominant_vendor_share": 1.11
+    "dominant_vendor_share": 1.1
   },
   {
     "constituency_id": 399,
     "constituency_name": "ADILABAD(ST)",
     "state_name": "Telangana",
-    "hhi": 52.26,
-    "total_vendors": 1560,
-    "total_funds": 2143030282.38,
+    "hhi": 50.92,
+    "total_vendors": 1587,
+    "total_funds": 2177951426.38,
     "is_monopoly": false,
     "dominant_vendor": "A F Construction op by Ismail",
-    "dominant_vendor_share": 3.85
+    "dominant_vendor_share": 3.79
   },
   {
     "constituency_id": 416,
     "constituency_name": "TRIPURA WEST",
     "state_name": "Tripura",
-    "hhi": 728.65,
-    "total_vendors": 70,
-    "total_funds": 308213220.77,
+    "hhi": 724.06,
+    "total_vendors": 71,
+    "total_funds": 309210269.77,
     "is_monopoly": false,
     "dominant_vendor": "A TO Z TRADING COMPANY",
-    "dominant_vendor_share": 20.52
+    "dominant_vendor_share": 20.46
   },
   {
     "constituency_id": 418,
     "constituency_name": "ALIGARH",
     "state_name": "Uttar Pradesh",
-    "hhi": 33.12,
-    "total_vendors": 2563,
-    "total_funds": 12108463174.5,
+    "hhi": 33.15,
+    "total_vendors": 2582,
+    "total_funds": 12240808758.92,
     "is_monopoly": false,
-    "dominant_vendor": "MS RAMESH CHANDRA PATEL",
-    "dominant_vendor_share": 1.24
+    "dominant_vendor": "SRIJAN CONSTRUCTION",
+    "dominant_vendor_share": 1.3
   },
   {
     "constituency_id": 498,
     "constituency_name": "NAINITAL UDHAM SINGH NAG.",
     "state_name": "Uttarakhand",
-    "hhi": 37.14,
-    "total_vendors": 5236,
-    "total_funds": 604956233.62,
+    "hhi": 37.74,
+    "total_vendors": 5241,
+    "total_funds": 608405212.62,
     "is_monopoly": false,
     "dominant_vendor": "Masti ram",
-    "dominant_vendor_share": 3.71
+    "dominant_vendor_share": 3.81
   },
   {
     "constituency_id": 503,
     "constituency_name": "ARAMBAG(SC)",
     "state_name": "West Bengal",
-    "hhi": 30.73,
-    "total_vendors": 2945,
-    "total_funds": 5250416389.15,
+    "hhi": 30.45,
+    "total_vendors": 2957,
+    "total_funds": 5280400413.15,
     "is_monopoly": false,
     "dominant_vendor": "SBM Infrasture India",
-    "dominant_vendor_share": 2.19
+    "dominant_vendor_share": 2.18
   },
   {
     "constituency_id": 547,
     "constituency_name": "Puducherry",
     "state_name": "Puducherry",
-    "hhi": 266.05,
-    "total_vendors": 66,
-    "total_funds": 110582301.0,
+    "hhi": 263.93,
+    "total_vendors": 67,
+    "total_funds": 114154957.0,
     "is_monopoly": false,
     "dominant_vendor": "THE NATIONAL SMALL INDUSTRIES CORPORATION LIMITED",
-    "dominant_vendor_share": 6.3
+    "dominant_vendor_share": 6.11
   }
 ]

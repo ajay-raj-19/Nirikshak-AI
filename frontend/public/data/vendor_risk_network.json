@@ -13,10 +13,35 @@
     ]
   },
   {
+    "vendor_name": "FORCE MOTORS LIMITED",
+    "constituencies_operated": 16,
+    "monopolies_controlled": 1,
+    "total_funds_captured": 200446690.0,
+    "risk_score": 6.25,
+    "regions": [
+      "BANASKANTHA",
+      "KANNUR",
+      "CHANDIGARH",
+      "SOUTH GOA",
+      "Puducherry",
+      "CUTTACK",
+      "Puducherry (Rajya Sabha Nodal District)",
+      "Uttar Pradesh (Rajya Sabha Nodal District)",
+      "RAVER",
+      "ANAKAPALLE",
+      "BANGALORE RURAL",
+      "Punjab (Rajya Sabha Nodal District)",
+      "Kerala (Rajya Sabha Nodal District)",
+      "West Bengal (Rajya Sabha Nodal District)",
+      "ARAMBAG(SC)",
+      "DAMAN and DIU"
+    ]
+  },
+  {
     "vendor_name": "TATA MOTORS",
     "constituencies_operated": 12,
     "monopolies_controlled": 1,
-    "total_funds_captured": 191359723.51,
+    "total_funds_captured": 192971991.51,
     "risk_score": 8.33,
     "regions": [
       "ANDAMAN AND NICOBAR ISLANDS",
@@ -37,7 +62,7 @@
     "vendor_name": "SML ISUZU LTD",
     "constituencies_operated": 8,
     "monopolies_controlled": 1,
-    "total_funds_captured": 170942894.0,
+    "total_funds_captured": 171129406.0,
     "risk_score": 12.5,
     "regions": [
       "CHANDIGARH",
@@ -81,7 +106,7 @@
     "vendor_name": "Vendor 96932",
     "constituencies_operated": 1,
     "monopolies_controlled": 1,
-    "total_funds_captured": 17012395.0,
+    "total_funds_captured": 17312395.0,
     "risk_score": 100.0,
     "regions": [
       "Manipur (Rajya Sabha Nodal District)"
@@ -125,7 +150,7 @@
     "vendor_name": "Vendor 98608",
     "constituencies_operated": 1,
     "monopolies_controlled": 1,
-    "total_funds_captured": 2250000.0,
+    "total_funds_captured": 3000000.0,
     "risk_score": 100.0,
     "regions": [
       "Manipur (Rajya Sabha Nodal District)"
@@ -155,6 +180,16 @@
     ]
   },
   {
+    "vendor_name": "Vendor 100224",
+    "constituencies_operated": 1,
+    "monopolies_controlled": 1,
+    "total_funds_captured": 1191023.0,
+    "risk_score": 100.0,
+    "regions": [
+      "DAMAN and DIU"
+    ]
+  },
+  {
     "vendor_name": "GANAPATI ENTERPRISE",
     "constituencies_operated": 1,
     "monopolies_controlled": 1,
@@ -162,16 +197,6 @@
     "risk_score": 100.0,
     "regions": [
       "Goa (Rajya Sabha Nodal District)"
-    ]
-  },
-  {
-    "vendor_name": "Vendor 100224",
-    "constituencies_operated": 1,
-    "monopolies_controlled": 1,
-    "total_funds_captured": 859371.0,
-    "risk_score": 100.0,
-    "regions": [
-      "DAMAN and DIU"
     ]
   },
   {
