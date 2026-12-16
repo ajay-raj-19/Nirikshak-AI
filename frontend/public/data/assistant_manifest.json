@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-30T06:06:23.519839+00:00",
+  "generated_at": "2026-12-16T16:36:20.190567+00:00",
   "index_version": "1.0.0",
   "source_artifact_hashes": {
-    "constituency_hhi.json": "ccf9515212610ded87f281267c5095801880317b943bd75224c37c362f2e3633",
-    "constituency_risk_heatmap.json": "5ad6dfc5fd36d41f9a7741b92590a62555b70d8059bf6747d391d585dead5e54",
-    "cost_and_delay_anomalies.json": "9de83f6136c56c90e57251fc1fb6ba00b94c4697e53f74404a04dfaed79be6b1",
-    "duplicate_project_alerts.json": "d694c587f9f54c18ab1735424d68f5164704bd3507246011d6f72acc48e78d12",
-    "finguard_anomalies.json": "1268cd41b6c25e11c97ce3f07a93614362449901753fb50428c6095d7fb03cd3",
-    "geointel_heatmap.geojson": "4317a69cff7295852ff3d3f2fcfd46542f37cddf10d8a1112c425f424cffaee8",
-    "mp_scorecard_summary.json": "cb98c4d9f5895ac42df76e82fd0b2d520956ed5125617b74fe92055f71e65326",
+    "constituency_hhi.json": "1ad80fe22c1e2a5b3e0528295bf1259176523abf8981d727efbe159263ca2457",
+    "constituency_risk_heatmap.json": "12ce50128f36b10ac1254385e9b307dae2b2acd9f0b06ec0ade06ac009c33956",
+    "cost_and_delay_anomalies.json": "0674e9e106c43d979d692d4d3ed1a35c9ca9c7216335e129c33b03b0d688311f",
+    "duplicate_project_alerts.json": "078149f59924ff66641ed4bb05fcbe22f6ed7733eb0ee384b0fdd71e1d63f227",
+    "finguard_anomalies.json": "17a3e9c3f8b7318c45a4b56c1864e756a97b2571295b1dc291fc70b12f97281d",
+    "geointel_heatmap.geojson": "10bfe59791c38fe1abd95e96c7b70c43a5c2781deaefa5c7e11eb8c3676b5cba",
+    "mp_scorecard_summary.json": "06e17c48658c9abe5f656ccf46f4fa6caf42ed9a339919726c1033895f8f92c7",
     "real_projects.json": "90da286d43b03aaa9b48bed3e616cd73fac66151f167ae4d3b6a0db8fdf7cd72",
-    "unified_project_evaluations.json": "a490731d6d455fe8aa01676fefc5a7a6fa2390b903e63844a33fb7a6a26f3924",
-    "vendor_risk_network.json": "a4a9fc767964de5ff9a4842b769c9e3476ffca439282c909aa8eb8d5f10f00c3"
+    "unified_project_evaluations.json": "e4320389981c94a8bb2f22bc6993c1a43db318bb55103ba6342574a87c2e1da0",
+    "vendor_risk_network.json": "747c25bc39a3e290d802b8053c19ef9c4c1dbefa35546d6dd8fdbab20e6fcbb5"
   },
   "source_record_counts": {
-    "constituency_hhi.json": 66,
-    "constituency_risk_heatmap.json": 67,
+    "constituency_hhi.json": 67,
+    "constituency_risk_heatmap.json": 68,
     "cost_and_delay_anomalies.json": 1000,
     "duplicate_project_alerts.json": 1000,
     "finguard_anomalies.json": 2000,
     "geointel_heatmap.geojson": 29,
-    "mp_scorecard_summary.json": 1222,
+    "mp_scorecard_summary.json": 1226,
     "real_projects.json": 27995,
     "unified_project_evaluations.json": 1000,
     "vendor_risk_network.json": 26
   },
-  "total_mps_indexed": 1069,
-  "total_records_analyzed": 34405,
-  "total_works_indexed": 29861
+  "total_mps_indexed": 1073,
+  "total_records_analyzed": 34411,
+  "total_works_indexed": 29858
 }

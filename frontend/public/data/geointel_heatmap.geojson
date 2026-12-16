@@ -14,11 +14,11 @@
         "constituency_id": 1,
         "const_name": "ANDAMAN AND NICOBAR ISLANDS",
         "state_name": "Andaman And Nicobar Islands",
-        "total_projects": 75,
+        "total_projects": 81,
         "high_risk_projects": 16,
-        "total_sanctioned": 181812962.0,
-        "spatial_risk_score": 0.2133,
-        "cluster_id": 6
+        "total_sanctioned": 197967755.0,
+        "spatial_risk_score": 0.1975,
+        "cluster_id": 4
       }
     },
     {
@@ -34,11 +34,11 @@
         "constituency_id": 2,
         "const_name": "ANAKAPALLE",
         "state_name": "Andhra Pradesh",
-        "total_projects": 7808,
-        "high_risk_projects": 1325,
-        "total_sanctioned": 5042015801.22,
-        "spatial_risk_score": 0.1697,
-        "cluster_id": 1
+        "total_projects": 7832,
+        "high_risk_projects": 1328,
+        "total_sanctioned": 5049512803.22,
+        "spatial_risk_score": 0.1696,
+        "cluster_id": 9
       }
     },
     {
@@ -55,10 +55,10 @@
         "const_name": "ARUNACHAL WEST",
         "state_name": "Arunachal Pradesh",
         "total_projects": 725,
-        "high_risk_projects": 100,
+        "high_risk_projects": 70,
         "total_sanctioned": 481439692.0,
-        "spatial_risk_score": 0.1379,
-        "cluster_id": 3
+        "spatial_risk_score": 0.0966,
+        "cluster_id": 1
       }
     },
     {
@@ -74,11 +74,11 @@
         "constituency_id": 30,
         "const_name": "BARPETA",
         "state_name": "Assam",
-        "total_projects": 4271,
-        "high_risk_projects": 735,
-        "total_sanctioned": 2584965382.08,
-        "spatial_risk_score": 0.1721,
-        "cluster_id": 3
+        "total_projects": 4364,
+        "high_risk_projects": 739,
+        "total_sanctioned": 2615689085.08,
+        "spatial_risk_score": 0.1693,
+        "cluster_id": 1
       }
     },
     {
@@ -94,11 +94,11 @@
         "constituency_id": 44,
         "const_name": "ARARIA",
         "state_name": "Bihar",
-        "total_projects": 11885,
-        "high_risk_projects": 1419,
-        "total_sanctioned": 8138542398.0,
-        "spatial_risk_score": 0.1194,
-        "cluster_id": 3
+        "total_projects": 12057,
+        "high_risk_projects": 1434,
+        "total_sanctioned": 8288452125.0,
+        "spatial_risk_score": 0.1189,
+        "cluster_id": 1
       }
     },
     {
@@ -114,11 +114,11 @@
         "constituency_id": 84,
         "const_name": "CHANDIGARH",
         "state_name": "Chandigarh",
-        "total_projects": 146,
-        "high_risk_projects": 23,
-        "total_sanctioned": 133119420.82,
-        "spatial_risk_score": 0.1575,
-        "cluster_id": 4
+        "total_projects": 151,
+        "high_risk_projects": 26,
+        "total_sanctioned": 135148420.82,
+        "spatial_risk_score": 0.1722,
+        "cluster_id": 6
       }
     },
     {
@@ -134,11 +134,11 @@
         "constituency_id": 85,
         "const_name": "RAIGARH(ST)",
         "state_name": "Chhattisgarh",
-        "total_projects": 4208,
-        "high_risk_projects": 804,
-        "total_sanctioned": 2041376807.23,
-        "spatial_risk_score": 0.1911,
-        "cluster_id": 1
+        "total_projects": 4267,
+        "high_risk_projects": 864,
+        "total_sanctioned": 2077023969.73,
+        "spatial_risk_score": 0.2025,
+        "cluster_id": 9
       }
     },
     {
@@ -154,11 +154,11 @@
         "constituency_id": 105,
         "const_name": "SOUTH GOA",
         "state_name": "Goa",
-        "total_projects": 387,
+        "total_projects": 411,
         "high_risk_projects": 42,
-        "total_sanctioned": 487150209.31,
-        "spatial_risk_score": 0.1085,
-        "cluster_id": 5
+        "total_sanctioned": 502625964.31,
+        "spatial_risk_score": 0.1022,
+        "cluster_id": 3
       }
     },
     {
@@ -174,11 +174,11 @@
         "constituency_id": 107,
         "const_name": "BANASKANTHA",
         "state_name": "Gujarat",
-        "total_projects": 16268,
-        "high_risk_projects": 2101,
-        "total_sanctioned": 5271412407.88,
-        "spatial_risk_score": 0.1291,
-        "cluster_id": 7
+        "total_projects": 16418,
+        "high_risk_projects": 2186,
+        "total_sanctioned": 5342783099.88,
+        "spatial_risk_score": 0.1331,
+        "cluster_id": 2
       }
     },
     {
@@ -194,11 +194,11 @@
         "constituency_id": 133,
         "const_name": "SONEPAT",
         "state_name": "Haryana",
-        "total_projects": 3742,
-        "high_risk_projects": 591,
-        "total_sanctioned": 1919023774.38,
-        "spatial_risk_score": 0.1579,
-        "cluster_id": 4
+        "total_projects": 3800,
+        "high_risk_projects": 599,
+        "total_sanctioned": 1960289737.38,
+        "spatial_risk_score": 0.1576,
+        "cluster_id": 6
       }
     },
     {
@@ -214,10 +214,10 @@
         "constituency_id": 143,
         "const_name": "HAMIRPUR_HP",
         "state_name": "Himachal Pradesh",
-        "total_projects": 3737,
-        "high_risk_projects": 831,
-        "total_sanctioned": 802083222.0,
-        "spatial_risk_score": 0.2224,
+        "total_projects": 3754,
+        "high_risk_projects": 856,
+        "total_sanctioned": 805902299.0,
+        "spatial_risk_score": 0.228,
         "cluster_id": 0
       }
     },
@@ -234,11 +234,11 @@
         "constituency_id": 147,
         "const_name": "ANANTNAG",
         "state_name": "Jammu And Kashmir",
-        "total_projects": 2229,
+        "total_projects": 2230,
         "high_risk_projects": 385,
-        "total_sanctioned": 932430630.0,
-        "spatial_risk_score": 0.1727,
-        "cluster_id": 4
+        "total_sanctioned": 932207633.0,
+        "spatial_risk_score": 0.1726,
+        "cluster_id": 6
       }
     },
     {
@@ -254,11 +254,11 @@
         "constituency_id": 152,
         "const_name": "HAZARIBAGH",
         "state_name": "Jharkhand",
-        "total_projects": 7565,
+        "total_projects": 7598,
         "high_risk_projects": 912,
-        "total_sanctioned": 2656635999.0,
-        "spatial_risk_score": 0.1206,
-        "cluster_id": 3
+        "total_sanctioned": 2667171945.0,
+        "spatial_risk_score": 0.12,
+        "cluster_id": 1
       }
     },
     {
@@ -274,11 +274,11 @@
         "constituency_id": 166,
         "const_name": "BANGALORE RURAL",
         "state_name": "Karnataka",
-        "total_projects": 10463,
-        "high_risk_projects": 1009,
-        "total_sanctioned": 5767977755.0,
-        "spatial_risk_score": 0.0964,
-        "cluster_id": 5
+        "total_projects": 10741,
+        "high_risk_projects": 1013,
+        "total_sanctioned": 5970499133.0,
+        "spatial_risk_score": 0.0943,
+        "cluster_id": 3
       }
     },
     {
@@ -294,11 +294,11 @@
         "constituency_id": 194,
         "const_name": "KANNUR",
         "state_name": "Kerala",
-        "total_projects": 8004,
-        "high_risk_projects": 543,
-        "total_sanctioned": 4429865034.75,
-        "spatial_risk_score": 0.0678,
-        "cluster_id": 5
+        "total_projects": 8154,
+        "high_risk_projects": 582,
+        "total_sanctioned": 4514206519.75,
+        "spatial_risk_score": 0.0714,
+        "cluster_id": 3
       }
     },
     {
@@ -318,7 +318,7 @@
         "high_risk_projects": 23,
         "total_sanctioned": 146470152.0,
         "spatial_risk_score": 0.1022,
-        "cluster_id": 4
+        "cluster_id": 6
       }
     },
     {
@@ -334,11 +334,11 @@
         "constituency_id": 216,
         "const_name": "BETUL(ST)",
         "state_name": "Madhya Pradesh",
-        "total_projects": 16219,
-        "high_risk_projects": 2046,
-        "total_sanctioned": 5720811800.38,
-        "spatial_risk_score": 0.1261,
-        "cluster_id": 7
+        "total_projects": 16423,
+        "high_risk_projects": 2067,
+        "total_sanctioned": 5784352765.38,
+        "spatial_risk_score": 0.1259,
+        "cluster_id": 2
       }
     },
     {
@@ -354,11 +354,11 @@
         "constituency_id": 245,
         "const_name": "RAVER",
         "state_name": "Maharashtra",
-        "total_projects": 10899,
-        "high_risk_projects": 343,
-        "total_sanctioned": 9207168292.02,
+        "total_projects": 11030,
+        "high_risk_projects": 347,
+        "total_sanctioned": 9302833897.02,
         "spatial_risk_score": 0.0315,
-        "cluster_id": 2
+        "cluster_id": 8
       }
     },
     {
@@ -374,11 +374,11 @@
         "constituency_id": 295,
         "const_name": "TURA",
         "state_name": "Meghalaya",
-        "total_projects": 1132,
-        "high_risk_projects": 130,
-        "total_sanctioned": 403855000.0,
-        "spatial_risk_score": 0.1148,
-        "cluster_id": 3
+        "total_projects": 1133,
+        "high_risk_projects": 129,
+        "total_sanctioned": 404055000.0,
+        "spatial_risk_score": 0.1139,
+        "cluster_id": 1
       }
     },
     {
@@ -396,9 +396,9 @@
         "state_name": "Nagaland",
         "total_projects": 71,
         "high_risk_projects": 9,
-        "total_sanctioned": 196000000.0,
+        "total_sanctioned": 193000000.0,
         "spatial_risk_score": 0.1268,
-        "cluster_id": 3
+        "cluster_id": 1
       }
     },
     {
@@ -414,11 +414,11 @@
         "constituency_id": 299,
         "const_name": "CUTTACK",
         "state_name": "Odisha",
-        "total_projects": 12651,
-        "high_risk_projects": 1689,
-        "total_sanctioned": 4156350245.0,
-        "spatial_risk_score": 0.1335,
-        "cluster_id": 1
+        "total_projects": 12900,
+        "high_risk_projects": 1693,
+        "total_sanctioned": 4199083584.0,
+        "spatial_risk_score": 0.1312,
+        "cluster_id": 9
       }
     },
     {
@@ -434,11 +434,11 @@
         "constituency_id": 321,
         "const_name": "BHATINDA",
         "state_name": "Punjab",
-        "total_projects": 5514,
-        "high_risk_projects": 121,
-        "total_sanctioned": 1695420141.0,
-        "spatial_risk_score": 0.0219,
-        "cluster_id": 9
+        "total_projects": 5666,
+        "high_risk_projects": 181,
+        "total_sanctioned": 1743881008.0,
+        "spatial_risk_score": 0.0319,
+        "cluster_id": 5
       }
     },
     {
@@ -454,10 +454,10 @@
         "constituency_id": 334,
         "const_name": "AJMER",
         "state_name": "Rajasthan",
-        "total_projects": 7685,
-        "high_risk_projects": 1826,
-        "total_sanctioned": 4263129272.01,
-        "spatial_risk_score": 0.2376,
+        "total_projects": 7799,
+        "high_risk_projects": 1850,
+        "total_sanctioned": 4297021004.01,
+        "spatial_risk_score": 0.2372,
         "cluster_id": 0
       }
     },
@@ -478,7 +478,7 @@
         "high_risk_projects": 19,
         "total_sanctioned": 247097080.0,
         "spatial_risk_score": 0.1011,
-        "cluster_id": 3
+        "cluster_id": 1
       }
     },
     {
@@ -494,11 +494,11 @@
         "constituency_id": 360,
         "const_name": "TIRUNELVELI",
         "state_name": "Tamil Nadu",
-        "total_projects": 11107,
-        "high_risk_projects": 904,
-        "total_sanctioned": 8821021670.5,
-        "spatial_risk_score": 0.0814,
-        "cluster_id": 5
+        "total_projects": 11271,
+        "high_risk_projects": 995,
+        "total_sanctioned": 8955613358.5,
+        "spatial_risk_score": 0.0883,
+        "cluster_id": 3
       }
     },
     {
@@ -514,11 +514,11 @@
         "constituency_id": 399,
         "const_name": "ADILABAD(ST)",
         "state_name": "Telangana",
-        "total_projects": 10262,
-        "high_risk_projects": 626,
-        "total_sanctioned": 3907640864.1,
-        "spatial_risk_score": 0.061,
-        "cluster_id": 2
+        "total_projects": 10480,
+        "high_risk_projects": 629,
+        "total_sanctioned": 3960401385.1,
+        "spatial_risk_score": 0.06,
+        "cluster_id": 8
       }
     },
     {
@@ -534,11 +534,11 @@
         "constituency_id": 416,
         "const_name": "TRIPURA WEST",
         "state_name": "Tripura",
-        "total_projects": 297,
-        "high_risk_projects": 80,
-        "total_sanctioned": 433601528.0,
-        "spatial_risk_score": 0.2694,
-        "cluster_id": 8
+        "total_projects": 299,
+        "high_risk_projects": 79,
+        "total_sanctioned": 444202526.0,
+        "spatial_risk_score": 0.2642,
+        "cluster_id": 7
       }
     },
     {
@@ -554,10 +554,10 @@
         "constituency_id": 418,
         "const_name": "ALIGARH",
         "state_name": "Uttar Pradesh",
-        "total_projects": 37471,
-        "high_risk_projects": 7719,
-        "total_sanctioned": 16303480909.61,
-        "spatial_risk_score": 0.206,
+        "total_projects": 37792,
+        "high_risk_projects": 7864,
+        "total_sanctioned": 16599691893.61,
+        "spatial_risk_score": 0.2081,
         "cluster_id": 0
       }
     },
@@ -574,11 +574,11 @@
         "constituency_id": 547,
         "const_name": "Puducherry",
         "state_name": "Puducherry",
-        "total_projects": 148,
-        "high_risk_projects": 6,
-        "total_sanctioned": 242887666.0,
-        "spatial_risk_score": 0.0405,
-        "cluster_id": 5
+        "total_projects": 151,
+        "high_risk_projects": 7,
+        "total_sanctioned": 258887666.0,
+        "spatial_risk_score": 0.0464,
+        "cluster_id": 3
       }
     }
   ]
